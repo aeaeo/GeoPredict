@@ -76,7 +76,7 @@
 ### 2. Клонування репозиторію
 
 ```bash
-git clone https://github.com/your-user/GeoPredict.git
+git clone https://github.com/aeaeo/GeoPredict.git
 cd GeoPredict
 ```
 
