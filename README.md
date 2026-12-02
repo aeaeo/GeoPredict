@@ -117,7 +117,7 @@ streamlit run main.py
 python launcher.py
 ```
 
-Інтерфейс відкриється в браузері за адресою `http://localhost:nnnn` .
+Інтерфейс відкриється в браузері за адресою `http://localhost:<port>` .
 
 ### 6. Збирання виконуваної версії для Windows (необов’язково)
 
